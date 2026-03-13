@@ -6,6 +6,8 @@ namespace DelMar.API.DAL.Interfaces
     public interface IDelMarUOW : IDisposable
     {
         ArticuloRepository Articulos { get; }
+        CategoriaRepository Categorias { get; }
+        ProveedorRepository Proveedores { get; }
         Task<int> SaveAsync();
     }
 }
